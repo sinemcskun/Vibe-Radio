@@ -1,0 +1,5 @@
+requests>=2.31
+python-dotenv>=1.0
+numpy>=1.26
+spotipy>=2.25
+pytest>=8

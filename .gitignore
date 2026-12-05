@@ -1,0 +1,19 @@
+# Anahtarlar ve oturumlar — asla commit etme
+.env
+.spotify_cache
+.cache*
+
+# Yerel veri (embedding önbelleği, geri bildirimler)
+data/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+
+# Editör / OS
+.vscode/
+.idea/
+.DS_Store
